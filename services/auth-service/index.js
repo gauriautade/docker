@@ -39,8 +39,8 @@ function writeLog() {
     console.log(log.trim());
 }
 
-// Generate logs every 2 seconds
-setInterval(writeLog, 2000);
+// Generate logs every 1 second
+setInterval(writeLog, 1000);
 
 // API
 app.get("/", (req, res) => {
